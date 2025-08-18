@@ -2,7 +2,7 @@
 
 The monitor component for AgenticSCG, relays on the jaeger official image in Docker Hub.
 
-![image-20250818150902139](public/sample-request.webp)
+![image-20250818150902139](https://github.com/Anxiu0101/AgenticSCG-Telemetry/blob/master/public/sample-request.webp)
 
 ## Get started
 
