@@ -16,7 +16,7 @@ docker run --name AgenticSCG-Telemetry -p 16686:16686 -p 4317:4317 -p 4318:4318 
 
 The AgenticSCG-Telemetry have been started. You can see the `localhost:16686` dashboard contains `AgenticSCG-ChatAsst` when you running the AgenticSCG-ChatAsst service after starting the AgenticSCG-Telemetry container.
 
-![image-20250818151121043](public/localhost-16686.webp)
+![image-20250818151121043](https://github.com/Anxiu0101/AgenticSCG-Telemetry/blob/master/public/localhost-16686.webp)
 
 > [!note]
 >
