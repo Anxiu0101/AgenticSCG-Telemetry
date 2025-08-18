@@ -2,7 +2,7 @@
 
 The monitor component for AgenticSCG, relays on the jaeger official image in Docker Hub.
 
-![image-20250818150902139](public/image-20250818150902139.png)
+![image-20250818150902139](public/sample-request.webp)
 
 ## Get started
 
@@ -16,7 +16,7 @@ docker run --name AgenticSCG-Telemetry -p 16686:16686 -p 4317:4317 -p 4318:4318 
 
 The AgenticSCG-Telemetry have been started. You can see the `localhost:16686` dashboard contains `AgenticSCG-ChatAsst` when you running the AgenticSCG-ChatAsst service after starting the AgenticSCG-Telemetry container.
 
-![image-20250818151121043](public/image-20250818151121043.png)
+![image-20250818151121043](public/localhost-16686.webp)
 
 > [!note]
 >
