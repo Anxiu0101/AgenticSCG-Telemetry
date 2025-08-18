@@ -1,6 +1,6 @@
 # AgenticSCG-Telemetry
 
-The monitor component for AgenticSCG, relays on the jaeger official image in Docker Hub.
+The monitor component for [AgenticSCG](https://github.com/Anxiu0101/AgenticSCG-ChatAsst), relays on the jaeger official image in Docker Hub.
 
 ![image-20250818150902139](https://github.com/Anxiu0101/AgenticSCG-Telemetry/blob/master/public/sample-request.webp)
 
@@ -20,4 +20,4 @@ The AgenticSCG-Telemetry have been started. You can see the `localhost:16686` da
 
 > [!note]
 >
-> The vercel ai-sdk which relied by AgenticSCG-ChatAsst contains open-telemetry exporter, which would automatic running. This jaeger container will receive the monitor data and present visualization.
+> The vercel ai-sdk which relied by [AgenticSCG-ChatAsst](https://github.com/Anxiu0101/AgenticSCG-ChatAsst) contains open-telemetry exporter, which would automatic running. This jaeger container will receive the monitor data and present visualization.
